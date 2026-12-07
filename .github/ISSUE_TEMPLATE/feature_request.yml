@@ -1,0 +1,57 @@
+name: Feature request
+description: Describe a user problem and a focused improvement for this Developer Preview.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the user problem, not just an implementation. File this in the relevant project's repository.
+        Developer Preview plans may change; a request is not a delivery commitment.
+        Do not share secrets or private data. Report vulnerabilities to dev@yetonemore.com, not here.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing requests and reviewed the project's documented scope.
+          required: true
+        - label: This request contains no sensitive information or undisclosed vulnerability details.
+          required: true
+  - type: input
+    id: project
+    attributes:
+      label: Project or component
+      description: Name the project and the workflow or component this affects.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Who needs this, what are they trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed outcome
+      description: Describe the desired behavior and how someone could verify that it solves the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include existing workflows, smaller changes, or reasons the feature belongs here.
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Privacy, permissions, and compatibility
+      description: Would this change network exposure, data sent to providers, agent approvals, required permissions, or existing behavior? Say if you are unsure.
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: How you could help
+      description: Optional implementation ideas, testing, documentation, or sanitized examples. No contribution commitment is required.
