@@ -8,7 +8,6 @@
   <br><br>
   <h1>Yet One More</h1>
   <p><strong>Local-first tools. Human-led work.</strong></p>
-  <p>A product family by <a href="https://reducednonsense.com/">Reduced Nonsense</a>.</p>
   <p><a href="https://yetonemore.com/">Website</a> · <a href="https://yetonemore.com/docs/">Documentation</a> · <a href="https://yetonemore.com/yom-suite/">The suite</a></p>
 </div>
 
@@ -44,4 +43,4 @@ Report vulnerabilities privately to **[dev@yetonemore.com](mailto:dev@yetonemore
 
 [Website](https://yetonemore.com/) · [Docs](https://yetonemore.com/docs/) · [X @YetOneMoreX](https://x.com/YetOneMoreX) · [YouTube @yetonemore](https://www.youtube.com/@yetonemore)
 
-**Contact:** [hello@yetonemore.com](mailto:hello@yetonemore.com) · **Security:** [dev@yetonemore.com](mailto:dev@yetonemore.com) · **Studio:** [Reduced Nonsense](https://reducednonsense.com/)
+**Contact:** [hello@yetonemore.com](mailto:hello@yetonemore.com) · **Security:** [dev@yetonemore.com](mailto:dev@yetonemore.com)
