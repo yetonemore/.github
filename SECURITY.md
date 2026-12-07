@@ -16,7 +16,7 @@ There is **no guaranteed response or remediation time, support SLA, or bounty pr
 
 Public Developer Previews are for evaluation and feedback, not a promise of production readiness. Unless a repository documents otherwise, security work targets the current preview; older versions and branches have no guaranteed maintenance or backports. Check each project's release notes and security policy for specific limitations.
 
-**YOM Gateway's public preview is held pending security hardening.** Its architecture documentation is not approval to deploy it on the public internet.
+**YOM Gateway: source held for security review.** Its architecture documentation is not approval to deploy it on the public internet.
 
 ## Trust boundaries
 
