@@ -23,7 +23,7 @@ Our public projects are **Developer Previews**. Interfaces and behavior may chan
 
 Maintainers may request changes or decline work that does not fit the project. There is no guaranteed review timeline. Participate respectfully under our [code of conduct](https://github.com/yetonemore/.github/blob/HEAD/CODE_OF_CONDUCT.md).
 
-## Licenses and brand marks
+## Licenses
 
 - **yom-remote** and **yom-conference** use **Apache-2.0**.
 - **yom-sheep** uses **GPL-2.0-or-later**.
@@ -31,4 +31,4 @@ Maintainers may request changes or decline work that does not fit the project. T
 
 By submitting a contribution, you offer it under the applicable license of the target project and confirm that you have the right to do so. Preserve existing copyright and license notices, identify third-party material and its license, and do not copy incompatible code between repositories.
 
-Yet One More names and logos are brand marks, separate from open-source code licenses. See [trademark guidance](https://github.com/yetonemore/.github/blob/HEAD/TRADEMARKS.md). For general questions, contact [hello@yetonemore.com](mailto:hello@yetonemore.com).
+For general questions, contact [hello@yetonemore.com](mailto:hello@yetonemore.com).
