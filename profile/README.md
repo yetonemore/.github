@@ -19,7 +19,6 @@ Yet One More builds local-first, open-source developer tools. That includes a un
 | --- | --- |
 | **[Yet One More Remote](https://github.com/yetonemore/yom-remote)** (`yom-remote`)<br>Developer Preview<br>Apache-2.0 | **Universal remote.** Phone and web chat (not an SSH terminal) for local coding agents over ACP, stream-json, SDK and CLI adapters — started for Grok Build; includes the 14-scheme Themes engine.<br>[Overview](https://yetonemore.com/yom-remote/) · [Docs](https://yetonemore.com/yom-remote/docs/) |
 | **[Yet One More SheeP](https://github.com/yetonemore/yom-sheep)** (`yom-sheep`)<br>Developer Preview · Free 1.0<br>GPL-2.0-or-later | **WordPress plugin.** Spreadsheet-to-catalog publishing with server-verified quote requests and a portable `<yom-sheep>` demo.<br>[Live demo](https://yetonemore.com/yom-sheep/) |
-| **[Yet One More Conference Room](https://github.com/yetonemore/yom-conference)** (`yom-conference`)<br>Developer Preview<br>Apache-2.0 | **Multi-model deliberation.** A human-gated brainstorm room with chair synthesis and minutes.<br>[Overview](https://yetonemore.com/conference-room/) · [Docs](https://yetonemore.com/conference-room/docs/) |
 
 **Developer Preview:** available for evaluation and feedback. Interfaces and integrations may change. Start with the installation guide and review the product's documented limits before using it for important work. Local-first does not mean offline: configured model providers may receive prompts and context. Use trusted environments, review agent permissions, and keep backups.
 
@@ -27,11 +26,12 @@ Yet One More builds local-first, open-source developer tools. That includes a un
 
 These projects are not part of the public developer-preview lineup above. Follow the [suite overview](https://yetonemore.com/yom-suite/) for context, not a release commitment.
 
+- **[Yet One More Conference Room](https://yetonemore.com/conference-room/)** — In development. A human-gated multi-model discussion room with chair synthesis and minutes.
 - **Yet One More Relay** — **Source held for security review.** Yet One More does not operate a hosted Relay; once security review finishes, we publish the source code so you can build and self-host it on your own server. [Architecture docs](https://yetonemore.com/yom-gateway/).
-- **[Yet One More Themes](https://yetonemore.com/yom-themes/)** — In development as a standalone shared package (the 14-scheme, 10-slot engine already runs inside Remote today).
-- **[Yet One More Bot](https://yetonemore.com/yombot/)** — In development.
-- **[Yet One More Control Room](https://yetonemore.com/control-room/)** — In development.
-- **[TV-Task](https://yetonemore.com/tv-task/)** — In development.
+- **[Yet One More Themes](https://yetonemore.com/in-development/#themes)** — In development as a standalone shared package (the 14-scheme, 10-slot engine already runs inside Remote today).
+- **[Yet One More Bot](https://yetonemore.com/in-development/#bot)** — In development.
+- **[Yet One More Control Room](https://yetonemore.com/in-development/#control-room)** — In development.
+- **[TV-Task](https://yetonemore.com/in-development/#tv-task)** — In development.
 
 ## Build with us
 

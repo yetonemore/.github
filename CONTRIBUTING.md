@@ -25,7 +25,7 @@ Maintainers may request changes or decline work that does not fit the project. T
 
 ## Licenses
 
-- **yom-remote** and **yom-conference** use **Apache-2.0**.
+- **yom-remote** uses **Apache-2.0**.
 - **yom-sheep** uses **GPL-2.0-or-later**.
 - Other projects may differ. The target repository's `LICENSE` and applicable file notices are authoritative; there is no organization-wide default code license.
 
